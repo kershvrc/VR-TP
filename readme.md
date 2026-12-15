@@ -26,7 +26,6 @@ A lightweight VRChat UdonSharp teleport trigger script with optional VR-only res
 | `vrOnly` | `bool` | `false` | When `true`, only VR players (`IsUserInVR()`) can trigger the teleport. |
 | `hideInteractOnDesktop` | `bool` | `true` | When `true` alongside `vrOnly`, sets `DisableInteractive = true` at `Start()` for non-VR players. |
 
-
 ## License
 
 MIT License
