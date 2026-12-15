@@ -1,10 +1,10 @@
 {
     "name":  "com.kershvrc.vrtp",
     "displayName":  "VR TP",
-    "version":  "0.0.2",
+    "version":  "0.0.3",
     "unity":  "2022.3",
     "description":  "VR TP tool for VRChat.",
-    "url":  "https://github.com/kershvrc/VR-TP/releases/download/0.0.2/com.kershvrc.vrtp-0.0.2.zip",
+    "url":  "https://github.com/kershvrc/VR-TP/releases/download/0.0.3/com.kershvrc.vrtp-0.0.3.zip",
     "author":  {
                    "name":  "kershvrc",
                    "url":  "https://github.com/kershvrc"
